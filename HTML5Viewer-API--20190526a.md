@@ -295,8 +295,8 @@ iAbViewerFrame.getImageInfo(ifrName).then(function(data) {
 ### 6.2. iAbViewerFrame.setCardViewDblClickAction(actionType, ifrName)
 * Parameter
   * actionType (String)
-    * AbCardViewDblClickAction.DEFAULT_VIEW or "DEFAULT_VIEW" (default)
-    * AbCardViewDblClickAction.POPUP_IMAGE_DETAIL or "POPUP_IMAGE_DETAIL" 
+    * "DEFAULT_VIEW" (default)
+    * "POPUP_IMAGE_DETAIL" 
   * ifrName : iFrame name (String)
 * 설명
   * 현재 ifrName 의 프레임상에 존재하는 뷰어의 모아보기(ListViewPopup / CardView) 에서 마우스 더블클릭 이벤트 발생시 처리해야하는 ACTION 을 지정합니다. <br/>기본값은 "DEFAULT_VIEW" 이며 이 경우 모아보기 (ListViewPopup / CardView) 에서 썸네일을 더블 클릭시 기본보기로 이동합니다. <br/>"POPUP_IMAGE_DETAIL" 로 값을 지정할 경우 현재 이미지를 팝업 창으로 표시합니다.
@@ -334,11 +334,11 @@ iAbViewerFrame.printAllPages(ifrName)
 * Result Data
   * [data]에는 지정된 출력한 페이지의 수와 Masking, Shape 정보가 있으며 그 내용은 다음과 같습니다.  
 
-|key			|Type	|설 명                              |
+|key|Type|설 명|
 | ----- | ----- | ----- |
-|totalPages	|Number	|출력한 페이지의 총 수                    |
-|shapePages	|Number	|Shape 가 있는 페이지의 총수              |
-|maskingPages|Number	|Masking 이 있는 페이지의 총수            |
+|totalPages	|Number	|출력한 페이지의 총 수                   |
+|shapePages	|Number	|Shape 가 있는 페이지의 총수             |
+|maskingPages|Number	|Masking 이 있는 페이지의 총수           |
 |pages		|Array 	|각 페이지 별 Shape, Masking 여부 Object|
 
 * Pages Structure  
