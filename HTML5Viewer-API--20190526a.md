@@ -295,7 +295,7 @@ iAbViewerFrame.getImageInfo(ifrName).then(function(data) {
 ### 6.2. iAbViewerFrame.setCardViewDblClickAction(actionType, ifrName)
 * Parameter
   * actionType (String)
-    * AbCardViewDblClickAction.DEFAULT_VIEW or "DEFAULT_VIEW" 
+    * AbCardViewDblClickAction.DEFAULT_VIEW or "DEFAULT_VIEW" (default)
     * AbCardViewDblClickAction.POPUP_IMAGE_DETAIL or "POPUP_IMAGE_DETAIL" 
   * ifrName : iFrame name (String)
 * 설명
