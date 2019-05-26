@@ -9,7 +9,7 @@
 
 #### 1.1.2. 사용 방법
 ```
-<iframe name="main" ab-topic="main" src="home.jsp?[Parameter]" ></iframe>
+<iframe name="main" ab-topic="main" src="home.jsp?[Parameters]" ></iframe>
 ```
 
 ### 1.2. API 호출
