@@ -50,9 +50,9 @@ iAbViewerFrame.showToolbar(true, ifrName).then(function(data) {
 * Parameter
   * isShow : 보이기/감추기 여부
   * ifrName : iFrame name
-* 설멸
+* 설명
   * Thumbnailbar보이기/감추기(Y/N)를 수행합니다.
-*사용 방법
+* 사용 방법
 ```
 iAbViewerFrame.showThumbnailbar(true, ifrName).then(function(data) {
     console.log("성공 : ", data);
@@ -270,8 +270,8 @@ data parameter 중 [data.name]은 Event가 어디서 발생되었는지를 명�
 |displayName	| String| 표시명 |
 
  
-### 5.5. Utility API
-#### 5.5.1. iAbViewerFrame.getImageInfo(ifrName)
+## 6. Utility API
+### 6.1. iAbViewerFrame.getImageInfo(ifrName)
 * Parameter
   * ifrName : iFrame name
 * 설명
@@ -292,7 +292,7 @@ iAbViewerFrame.getImageInfo(ifrName).then(function(data) {
 |imgPath | String|지정한 ifrName 에 해당하는 Viewer 에 선택된 이미지의 파일 경로|
 
 
-#### 5.5.2. iAbViewerFrame.setCardViewDblClickAction(actionType, ifrName)
+### 6.2. iAbViewerFrame.setCardViewDblClickAction(actionType, ifrName)
 * Parameter
   * actionType (String)
     * AbCardViewDblClickAction.DEFAULT_VIEW or "DEFAULT_VIEW" 
@@ -316,7 +316,7 @@ iAbViewerFrame.setCardViewDblClickAction(actionType, ifrName)
 | ----- | ----- | ----- |
 |actionType	| String | 지정한 ifrName 에 해당하는 Viewer 에 지정된 모아보기 ListView 의 Mouse Double Click 시의 Action 문자열 값. <br/>"DEFAULT_VIEW" 또는 "POPUP_IMAGE_DETAIL" |
 
-#### 5.5.3. iAbViewerFrame.printAllPages(ifrName)
+#### 6.3. iAbViewerFrame.printAllPages(ifrName)
 * Parameter
   * ifrName : iFrame name (String)
 * 설명
